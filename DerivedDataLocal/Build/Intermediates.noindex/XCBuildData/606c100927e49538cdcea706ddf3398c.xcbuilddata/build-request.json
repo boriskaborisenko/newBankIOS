@@ -1,0 +1,70 @@
+{
+  "buildCommand" : {
+    "command" : "build",
+    "skipDependencies" : false,
+    "style" : "buildOnly"
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "00119ebf695e987c615dadf4d9dec153b8370cf87d787376673975698e32b46a"
+    }
+  ],
+  "containerPath" : "/Users/boriskaborisenko/Desktop/newBankIOS/newBankIOS.xcodeproj",
+  "continueBuildingAfterErrors" : false,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "activeArchitecture" : "undefined_arch",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : true,
+      "platform" : "iphoneos",
+      "sdk" : "iphoneos26.2",
+      "sdkVariant" : "iphoneos",
+      "supportedArchitectures" : [
+        "armv4t",
+        "armv5",
+        "armv6",
+        "armv7",
+        "armv7f",
+        "armv7s",
+        "armv7k",
+        "arm64",
+        "arm64e"
+      ],
+      "targetArchitecture" : "undefined_arch"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex",
+      "buildProductsPath" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Products",
+      "derivedDataPath" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal",
+      "indexDataStoreFolderPath" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Index.noindex/PrecompiledHeaders",
+      "pchPath" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/PrecompiledHeaders"
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "commandLine" : {
+        "table" : {
+          "CODE_SIGNING_ALLOWED" : "NO",
+          "CODE_SIGNING_REQUIRED" : "NO"
+        }
+      },
+      "synthesized" : {
+        "table" : {
+          "ACTION" : "build",
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "YES"
+        }
+      }
+    }
+  },
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}

@@ -1,0 +1,169 @@
+{
+  "" : {
+    "diagnostics" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/newBankIOS-primary.dia",
+    "emit-module-dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/newBankIOS-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/newBankIOS-primary-emit-module.dia",
+    "pch" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/newBankIOS-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/newBankIOS-primary.swiftdeps"
+  },
+  "/Users/boriskaborisenko/Desktop/newBankIOS/App/AppDataStore.swift" : {
+    "const-values" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/AppDataStore.swiftconstvalues",
+    "dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/AppDataStore.d",
+    "diagnostics" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/AppDataStore.dia",
+    "index-unit-output-path" : "/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/AppDataStore.o",
+    "llvm-bc" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/AppDataStore.bc",
+    "object" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/AppDataStore.o",
+    "swift-dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/AppDataStore.swiftdeps",
+    "swiftmodule" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/AppDataStore~partial.swiftmodule"
+  },
+  "/Users/boriskaborisenko/Desktop/newBankIOS/App/AppPreferences.swift" : {
+    "const-values" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/AppPreferences.swiftconstvalues",
+    "dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/AppPreferences.d",
+    "diagnostics" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/AppPreferences.dia",
+    "index-unit-output-path" : "/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/AppPreferences.o",
+    "llvm-bc" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/AppPreferences.bc",
+    "object" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/AppPreferences.o",
+    "swift-dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/AppPreferences.swiftdeps",
+    "swiftmodule" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/AppPreferences~partial.swiftmodule"
+  },
+  "/Users/boriskaborisenko/Desktop/newBankIOS/App/BankCatalog.swift" : {
+    "const-values" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/BankCatalog.swiftconstvalues",
+    "dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/BankCatalog.d",
+    "diagnostics" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/BankCatalog.dia",
+    "index-unit-output-path" : "/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/BankCatalog.o",
+    "llvm-bc" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/BankCatalog.bc",
+    "object" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/BankCatalog.o",
+    "swift-dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/BankCatalog.swiftdeps",
+    "swiftmodule" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/BankCatalog~partial.swiftmodule"
+  },
+  "/Users/boriskaborisenko/Desktop/newBankIOS/App/BankNotification.swift" : {
+    "const-values" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/BankNotification.swiftconstvalues",
+    "dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/BankNotification.d",
+    "diagnostics" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/BankNotification.dia",
+    "index-unit-output-path" : "/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/BankNotification.o",
+    "llvm-bc" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/BankNotification.bc",
+    "object" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/BankNotification.o",
+    "swift-dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/BankNotification.swiftdeps",
+    "swiftmodule" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/BankNotification~partial.swiftmodule"
+  },
+  "/Users/boriskaborisenko/Desktop/newBankIOS/App/CardControlsView.swift" : {
+    "const-values" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CardControlsView.swiftconstvalues",
+    "dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CardControlsView.d",
+    "diagnostics" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CardControlsView.dia",
+    "index-unit-output-path" : "/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CardControlsView.o",
+    "llvm-bc" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CardControlsView.bc",
+    "object" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CardControlsView.o",
+    "swift-dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CardControlsView.swiftdeps",
+    "swiftmodule" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CardControlsView~partial.swiftmodule"
+  },
+  "/Users/boriskaborisenko/Desktop/newBankIOS/App/CardsView.swift" : {
+    "const-values" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CardsView.swiftconstvalues",
+    "dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CardsView.d",
+    "diagnostics" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CardsView.dia",
+    "index-unit-output-path" : "/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CardsView.o",
+    "llvm-bc" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CardsView.bc",
+    "object" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CardsView.o",
+    "swift-dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CardsView.swiftdeps",
+    "swiftmodule" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CardsView~partial.swiftmodule"
+  },
+  "/Users/boriskaborisenko/Desktop/newBankIOS/App/CurrencySupport.swift" : {
+    "const-values" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CurrencySupport.swiftconstvalues",
+    "dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CurrencySupport.d",
+    "diagnostics" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CurrencySupport.dia",
+    "index-unit-output-path" : "/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CurrencySupport.o",
+    "llvm-bc" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CurrencySupport.bc",
+    "object" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CurrencySupport.o",
+    "swift-dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CurrencySupport.swiftdeps",
+    "swiftmodule" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/CurrencySupport~partial.swiftmodule"
+  },
+  "/Users/boriskaborisenko/Desktop/newBankIOS/App/HomeView.swift" : {
+    "const-values" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/HomeView.swiftconstvalues",
+    "dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/HomeView.d",
+    "diagnostics" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/HomeView.dia",
+    "index-unit-output-path" : "/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/HomeView.o",
+    "llvm-bc" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/HomeView.bc",
+    "object" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/HomeView.o",
+    "swift-dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/HomeView.swiftdeps",
+    "swiftmodule" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/HomeView~partial.swiftmodule"
+  },
+  "/Users/boriskaborisenko/Desktop/newBankIOS/App/NotificationsView.swift" : {
+    "const-values" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/NotificationsView.swiftconstvalues",
+    "dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/NotificationsView.d",
+    "diagnostics" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/NotificationsView.dia",
+    "index-unit-output-path" : "/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/NotificationsView.o",
+    "llvm-bc" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/NotificationsView.bc",
+    "object" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/NotificationsView.o",
+    "swift-dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/NotificationsView.swiftdeps",
+    "swiftmodule" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/NotificationsView~partial.swiftmodule"
+  },
+  "/Users/boriskaborisenko/Desktop/newBankIOS/App/PlaceholderScreen.swift" : {
+    "const-values" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/PlaceholderScreen.swiftconstvalues",
+    "dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/PlaceholderScreen.d",
+    "diagnostics" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/PlaceholderScreen.dia",
+    "index-unit-output-path" : "/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/PlaceholderScreen.o",
+    "llvm-bc" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/PlaceholderScreen.bc",
+    "object" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/PlaceholderScreen.o",
+    "swift-dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/PlaceholderScreen.swiftdeps",
+    "swiftmodule" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/PlaceholderScreen~partial.swiftmodule"
+  },
+  "/Users/boriskaborisenko/Desktop/newBankIOS/App/RootTabView.swift" : {
+    "const-values" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/RootTabView.swiftconstvalues",
+    "dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/RootTabView.d",
+    "diagnostics" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/RootTabView.dia",
+    "index-unit-output-path" : "/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/RootTabView.o",
+    "llvm-bc" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/RootTabView.bc",
+    "object" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/RootTabView.o",
+    "swift-dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/RootTabView.swiftdeps",
+    "swiftmodule" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/RootTabView~partial.swiftmodule"
+  },
+  "/Users/boriskaborisenko/Desktop/newBankIOS/App/SettingsView.swift" : {
+    "const-values" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/SettingsView.swiftconstvalues",
+    "dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/SettingsView.d",
+    "diagnostics" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/SettingsView.dia",
+    "index-unit-output-path" : "/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/SettingsView.o",
+    "llvm-bc" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/SettingsView.bc",
+    "object" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/SettingsView.o",
+    "swift-dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/SettingsView.swiftdeps",
+    "swiftmodule" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/SettingsView~partial.swiftmodule"
+  },
+  "/Users/boriskaborisenko/Desktop/newBankIOS/App/Theme.swift" : {
+    "const-values" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/Theme.swiftconstvalues",
+    "dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/Theme.d",
+    "diagnostics" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/Theme.dia",
+    "index-unit-output-path" : "/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/Theme.o",
+    "llvm-bc" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/Theme.bc",
+    "object" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/Theme.o",
+    "swift-dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/Theme.swiftdeps",
+    "swiftmodule" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/Theme~partial.swiftmodule"
+  },
+  "/Users/boriskaborisenko/Desktop/newBankIOS/App/TransactionsView.swift" : {
+    "const-values" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/TransactionsView.swiftconstvalues",
+    "dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/TransactionsView.d",
+    "diagnostics" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/TransactionsView.dia",
+    "index-unit-output-path" : "/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/TransactionsView.o",
+    "llvm-bc" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/TransactionsView.bc",
+    "object" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/TransactionsView.o",
+    "swift-dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/TransactionsView.swiftdeps",
+    "swiftmodule" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/TransactionsView~partial.swiftmodule"
+  },
+  "/Users/boriskaborisenko/Desktop/newBankIOS/App/newBankIOSApp.swift" : {
+    "const-values" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/newBankIOSApp.swiftconstvalues",
+    "dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/newBankIOSApp.d",
+    "diagnostics" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/newBankIOSApp.dia",
+    "index-unit-output-path" : "/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/newBankIOSApp.o",
+    "llvm-bc" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/newBankIOSApp.bc",
+    "object" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/newBankIOSApp.o",
+    "swift-dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/newBankIOSApp.swiftdeps",
+    "swiftmodule" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/newBankIOSApp~partial.swiftmodule"
+  },
+  "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/boriskaborisenko/Desktop/newBankIOS/DerivedDataLocal/Build/Intermediates.noindex/newBankIOS.build/Debug-iphoneos/newBankIOS.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  }
+}

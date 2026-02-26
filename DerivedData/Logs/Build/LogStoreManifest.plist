@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>logFormatVersion</key>
+	<integer>12</integer>
+	<key>logs</key>
+	<dict>
+		<key>E880068F-70B7-4419-8375-F768D63369A2</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>E880068F-70B7-4419-8375-F768D63369A2.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>E</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>1</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>newBankIOS project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>newBankIOS</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project newBankIOS with scheme newBankIOS</string>
+			<key>timeStartedRecording</key>
+			<real>793802103.12811005</real>
+			<key>timeStoppedRecording</key>
+			<real>793802111.62368703</real>
+			<key>title</key>
+			<string>Building project newBankIOS with scheme newBankIOS</string>
+			<key>uniqueIdentifier</key>
+			<string>E880068F-70B7-4419-8375-F768D63369A2</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

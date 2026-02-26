@@ -1,0 +1,379 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		19FEE84D3BC0BA98341761AA /* newBankIOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15FC13B042B62D734B324CB7 /* newBankIOSApp.swift */; };
+		2BB023BD9E51E8365F19A1A4 /* CurrencySupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = F77623172224ECE8CDB0AEC9 /* CurrencySupport.swift */; };
+		31D24B9A96C1790B2E978994 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82CCEE92F297FD5B61FFA613 /* SettingsView.swift */; };
+		3528B457A2A2D359FF81F714 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 68D6A631934EFE66592EA555 /* LaunchScreen.storyboard */; };
+		366D10BBC628BA7F4A19B41E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ECFB4D22F54344D811246D20 /* Assets.xcassets */; };
+		5B4874805C0633B051E2611C /* AppDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E013F9726C2F510B1D4495F /* AppDataStore.swift */; };
+		605B486B492E33C237A937D1 /* BankNotification.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3344C7AAAF0584931F683108 /* BankNotification.swift */; };
+		616FAF79B671E2A13EF463D8 /* PlaceholderScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6F2644EE5BB611A08A05FE1 /* PlaceholderScreen.swift */; };
+		655D7B3D7950C66413E672B8 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 713B4272088F8375ABDA2B63 /* HomeView.swift */; };
+		711965E095156C7570A73D94 /* CardsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1F37890467CF3AA5218423D /* CardsView.swift */; };
+		87439E4D4277445EBC6BD34E /* BankCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = E363E8666CD1E4D36BBC8393 /* BankCatalog.swift */; };
+		95E21348943B736BB854F6DF /* CardControlsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BF22378B1E7C4C213A7C34F /* CardControlsView.swift */; };
+		B4393D85FAC205F97D471755 /* TransactionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDD1DEAEEE51EC375F2E29B0 /* TransactionsView.swift */; };
+		BDAC646636DB29FB564F22C3 /* NotificationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C41196DE274F45298F05224 /* NotificationsView.swift */; };
+		CA9847DA251AFE08C5AC7298 /* AppPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = C59CD32B05E6FAE88D14E116 /* AppPreferences.swift */; };
+		E3DEF40C54C1CC7A4EC4B299 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A373384DD22362FFE50EBC1 /* Theme.swift */; };
+		EA7D931E672E813FB434DD42 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4E812478E905B6318D7755A /* RootTabView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		15FC13B042B62D734B324CB7 /* newBankIOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = newBankIOSApp.swift; sourceTree = "<group>"; };
+		3344C7AAAF0584931F683108 /* BankNotification.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BankNotification.swift; sourceTree = "<group>"; };
+		4C41196DE274F45298F05224 /* NotificationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationsView.swift; sourceTree = "<group>"; };
+		5A373384DD22362FFE50EBC1 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		68D6A631934EFE66592EA555 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		713B4272088F8375ABDA2B63 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		7DC7511A0387CD2C42A47421 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		7E013F9726C2F510B1D4495F /* AppDataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDataStore.swift; sourceTree = "<group>"; };
+		82CCEE92F297FD5B61FFA613 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		8BF22378B1E7C4C213A7C34F /* CardControlsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardControlsView.swift; sourceTree = "<group>"; };
+		9A2E92029D08D15D6F2A737D /* newBankIOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = newBankIOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C1F37890467CF3AA5218423D /* CardsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardsView.swift; sourceTree = "<group>"; };
+		C4E812478E905B6318D7755A /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		C59CD32B05E6FAE88D14E116 /* AppPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPreferences.swift; sourceTree = "<group>"; };
+		E363E8666CD1E4D36BBC8393 /* BankCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BankCatalog.swift; sourceTree = "<group>"; };
+		E6F2644EE5BB611A08A05FE1 /* PlaceholderScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceholderScreen.swift; sourceTree = "<group>"; };
+		ECFB4D22F54344D811246D20 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EDD1DEAEEE51EC375F2E29B0 /* TransactionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionsView.swift; sourceTree = "<group>"; };
+		F77623172224ECE8CDB0AEC9 /* CurrencySupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrencySupport.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		402CB5A9FD8959639A714E35 = {
+			isa = PBXGroup;
+			children = (
+				97F5CAA3DD03481674BD1C94 /* App */,
+				9A510CB909E0D51051DBB6DB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		97F5CAA3DD03481674BD1C94 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				7E013F9726C2F510B1D4495F /* AppDataStore.swift */,
+				C59CD32B05E6FAE88D14E116 /* AppPreferences.swift */,
+				ECFB4D22F54344D811246D20 /* Assets.xcassets */,
+				E363E8666CD1E4D36BBC8393 /* BankCatalog.swift */,
+				3344C7AAAF0584931F683108 /* BankNotification.swift */,
+				8BF22378B1E7C4C213A7C34F /* CardControlsView.swift */,
+				C1F37890467CF3AA5218423D /* CardsView.swift */,
+				F77623172224ECE8CDB0AEC9 /* CurrencySupport.swift */,
+				713B4272088F8375ABDA2B63 /* HomeView.swift */,
+				7DC7511A0387CD2C42A47421 /* Info.plist */,
+				68D6A631934EFE66592EA555 /* LaunchScreen.storyboard */,
+				15FC13B042B62D734B324CB7 /* newBankIOSApp.swift */,
+				4C41196DE274F45298F05224 /* NotificationsView.swift */,
+				E6F2644EE5BB611A08A05FE1 /* PlaceholderScreen.swift */,
+				C4E812478E905B6318D7755A /* RootTabView.swift */,
+				82CCEE92F297FD5B61FFA613 /* SettingsView.swift */,
+				5A373384DD22362FFE50EBC1 /* Theme.swift */,
+				EDD1DEAEEE51EC375F2E29B0 /* TransactionsView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		9A510CB909E0D51051DBB6DB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9A2E92029D08D15D6F2A737D /* newBankIOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		65FA3E2DD1ED56970CB272B5 /* newBankIOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E5717EE6B6291416B26F2D6D /* Build configuration list for PBXNativeTarget "newBankIOS" */;
+			buildPhases = (
+				3E383EE7FB16AD591B53E7D9 /* Sources */,
+				ABDA4EBBC7CF13B8C70402AD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = newBankIOS;
+			packageProductDependencies = (
+			);
+			productName = newBankIOS;
+			productReference = 9A2E92029D08D15D6F2A737D /* newBankIOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6A8BB4FF81F11C7A1A4BC38F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					65FA3E2DD1ED56970CB272B5 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 3C580E2FCDA3F0A8227DE55C /* Build configuration list for PBXProject "newBankIOS" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 402CB5A9FD8959639A714E35;
+			minimizedProjectReferenceProxies = 1;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				65FA3E2DD1ED56970CB272B5 /* newBankIOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		ABDA4EBBC7CF13B8C70402AD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				366D10BBC628BA7F4A19B41E /* Assets.xcassets in Resources */,
+				3528B457A2A2D359FF81F714 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3E383EE7FB16AD591B53E7D9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5B4874805C0633B051E2611C /* AppDataStore.swift in Sources */,
+				CA9847DA251AFE08C5AC7298 /* AppPreferences.swift in Sources */,
+				87439E4D4277445EBC6BD34E /* BankCatalog.swift in Sources */,
+				605B486B492E33C237A937D1 /* BankNotification.swift in Sources */,
+				95E21348943B736BB854F6DF /* CardControlsView.swift in Sources */,
+				711965E095156C7570A73D94 /* CardsView.swift in Sources */,
+				2BB023BD9E51E8365F19A1A4 /* CurrencySupport.swift in Sources */,
+				655D7B3D7950C66413E672B8 /* HomeView.swift in Sources */,
+				BDAC646636DB29FB564F22C3 /* NotificationsView.swift in Sources */,
+				616FAF79B671E2A13EF463D8 /* PlaceholderScreen.swift in Sources */,
+				EA7D931E672E813FB434DD42 /* RootTabView.swift in Sources */,
+				31D24B9A96C1790B2E978994 /* SettingsView.swift in Sources */,
+				E3DEF40C54C1CC7A4EC4B299 /* Theme.swift in Sources */,
+				B4393D85FAC205F97D471755 /* TransactionsView.swift in Sources */,
+				19FEE84D3BC0BA98341761AA /* newBankIOSApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3CF7F68CF54CE65CD315ACE6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PZQ3CRGSD9;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Use Face ID to securely unlock your account and confirm sensitive actions.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.newBankIOS;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6D855958B184A1A016121909 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PZQ3CRGSD9;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Use Face ID to securely unlock your account and confirm sensitive actions.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = NO;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.newBankIOS;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9B1386AE505E8E3201BC5B53 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D1C80CC1CF3766D46A547339 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3C580E2FCDA3F0A8227DE55C /* Build configuration list for PBXProject "newBankIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D1C80CC1CF3766D46A547339 /* Debug */,
+				9B1386AE505E8E3201BC5B53 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E5717EE6B6291416B26F2D6D /* Build configuration list for PBXNativeTarget "newBankIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6D855958B184A1A016121909 /* Debug */,
+				3CF7F68CF54CE65CD315ACE6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6A8BB4FF81F11C7A1A4BC38F /* Project object */;
+}

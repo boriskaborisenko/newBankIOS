@@ -1,0 +1,62 @@
+{
+  "buildCommand" : {
+    "command" : "build",
+    "skipDependencies" : false,
+    "style" : "buildOnly"
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "00119ebf695e987c615dadf4d9dec153b8370cf87d787376673975698e32b46a"
+    }
+  ],
+  "containerPath" : "/Users/boriskaborisenko/Desktop/newBankIOS/newBankIOS.xcodeproj",
+  "continueBuildingAfterErrors" : false,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "activeArchitecture" : "undefined_arch",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : true,
+      "platform" : "iphonesimulator",
+      "sdk" : "iphonesimulator26.2",
+      "sdkVariant" : "iphonesimulator",
+      "supportedArchitectures" : [
+        "i386",
+        "x86_64"
+      ],
+      "targetArchitecture" : "undefined_arch"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/Users/boriskaborisenko/Desktop/newBankIOS/.DerivedData/Build/Intermediates.noindex",
+      "buildProductsPath" : "/Users/boriskaborisenko/Desktop/newBankIOS/.DerivedData/Build/Products",
+      "derivedDataPath" : "/Users/boriskaborisenko/Desktop/newBankIOS/.DerivedData",
+      "indexDataStoreFolderPath" : "/Users/boriskaborisenko/Desktop/newBankIOS/.DerivedData/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/boriskaborisenko/Desktop/newBankIOS/.DerivedData/Index.noindex/PrecompiledHeaders",
+      "pchPath" : "/Users/boriskaborisenko/Desktop/newBankIOS/.DerivedData/Build/Intermediates.noindex/PrecompiledHeaders"
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "commandLine" : {
+        "table" : {
+          "CODE_SIGNING_ALLOWED" : "NO"
+        }
+      },
+      "synthesized" : {
+        "table" : {
+          "ACTION" : "build",
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "YES"
+        }
+      }
+    }
+  },
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}
